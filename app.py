@@ -99,9 +99,9 @@ except Exception:
 @st.cache_data
 def load_data():
     try:
-        df = pd.read_csv("data/keep_merged.csv")
+        df = pd.read_csv("keep_merged.csv")
     except FileNotFoundError:
-        st.error("❌ `data/keep_merged.csv` 파일이 없습니다. `preprocess.py`를 먼저 실행하세요.")
+        st.error("❌ `keep_merged.csv` 파일이 없습니다. `preprocess.py`를 먼저 실행하세요.")
         st.stop()
     df['income_q_num'] = df['income_q'].map({'Q1':1,'Q2':2,'Q3':3,'Q4':4,'Q5':5})
     df_match = df.dropna(subset=MATCH_FEATURES).copy()
