@@ -1,0 +1,8 @@
+streamlit
+pandas
+pyreadstat
+scikit-learn
+plotly
+anthropic
+numpy
+openpyxl
